@@ -8,7 +8,7 @@ We scrape the last statements of all 605 people executed in Texas between 1982 a
 
 1. Download and install [R from CRAN](https://cran.r-project.org/mirrors.html) and [RStudio](https://posit.co/download/rstudio-desktop/). RStudio includes Quarto, which renders the report.
 2. Clone this repository:
-   `git clone https://github.com/lucaa89/sta323-final-project`
+   `git clone https://github.com/lucaa89/famous-last-words`
 3. Open `sta323-final-project.Rproj` in RStudio and install the required packages:
    ```r
    install.packages(c("tidyverse", "rvest", "janitor", "here", "reticulate",
